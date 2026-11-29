@@ -264,3 +264,8 @@ h1, h2, h3 { font-family: "Inter Display", "Inter", sans-serif; line-height: 1.0
   .contacto .esteto { width: 170px; top: -134px; }
   .contacto .contacto-in { padding-top: 143px; }
 }
+
+/* Descarga para Windows y Mac */
+.descarga-botones { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.descarga .descarga-botones .btn-grande { margin-top: 0; }
+@media (max-width: 640px) { .descarga-botones { flex-direction: column; } }
