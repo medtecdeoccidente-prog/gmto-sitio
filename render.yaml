@@ -12,7 +12,7 @@ services:
         destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.4/NICO-instalador-0.9.4.exe
       - type: redirect
         source: /descargar-mac
-        destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.4/NICO-0.9.4-mac.dmg
+        destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.5/NICO-0.9.5-mac.dmg
     headers:
       - path: /*
         name: X-Content-Type-Options
