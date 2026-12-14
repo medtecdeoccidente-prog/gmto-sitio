@@ -9,7 +9,7 @@ services:
     routes:
       - type: redirect
         source: /descargar
-        destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.4/NICO-instalador-0.9.4.exe
+        destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.7/NICO-instalador-0.9.7.exe
       - type: redirect
         source: /descargar-mac
         destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.5/NICO-0.9.5-mac.dmg
