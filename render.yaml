@@ -1,5 +1,5 @@
 # Sitio de GMTO en Render (sitio estático, gratis). Se publican los archivos de la raíz del repositorio.
-# Para cambiar de versión del instalador, cambia las líneas «destination» de /descargar (Windows) y /descargar-mac (Mac).
+# Los botones de descarga van al servidor de GMTO, que lleva a la versión publicada en el panel (Versiones).
 services:
   - type: web
     name: gmto
@@ -9,10 +9,10 @@ services:
     routes:
       - type: redirect
         source: /descargar
-        destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.7/NICO-instalador-0.9.7.exe
+        destination: https://gmto-servicio.onrender.com/descargar
       - type: redirect
         source: /descargar-mac
-        destination: https://github.com/medtecdeoccidente-prog/gmto-sitio/releases/download/v0.9.5/NICO-0.9.5-mac.dmg
+        destination: https://gmto-servicio.onrender.com/descargar-mac
     headers:
       - path: /*
         name: X-Content-Type-Options
@@ -27,5 +27,11 @@ services:
         name: Cache-Control
         value: public, max-age=86400
       - path: /*.woff
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /*.mp4
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /*.jpg
         name: Cache-Control
         value: public, max-age=86400

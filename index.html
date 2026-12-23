@@ -1,326 +1,174 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="es-MX">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GMTO · NICO</title>
-<meta name="description" content="GMTO, tecnología médica de precisión. NICO: todo tu consultorio en un mismo programa. Expediente, consulta, agenda, informes médicos y finanzas, con los datos de tus pacientes en tu computadora.">
-<meta property="og:title" content="NICO by GMTO · Todo tu consultorio en un mismo programa">
-<meta property="og:description" content="Expediente, consulta, agenda, informes médicos y finanzas. Los datos de tus pacientes nunca salen de tu computadora.">
-<meta property="og:image" content="portada.jpg">
-<meta name="theme-color" content="#F6F5F2">
-<link rel="icon" type="image/png" href="nico.png">
+<title>GMTO | Alta tecnología médica</title>
+<meta name="description" content="GMTO hace NICO, la suite integral para la práctica médica privada: expediente, consulta, agenda, informes médicos y finanzas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gmto.onrender.com/">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="GMTO">
+<meta property="og:title" content="GMTO | Alta tecnología médica">
+<meta property="og:description" content="Conoce NICO, la suite integral para la práctica médica privada.">
+<meta property="og:image" content="https://gmto.onrender.com/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gmto.onrender.com/">
+<meta name="theme-color" content="#f3f0ea">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="sitio.css">
 </head>
 <body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra"><div class="marco">
+  <a class="logo" href="#inicio">GMTO</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#nico">NICO</a><a href="#contacto">Contacto</a>
+    <a class="btn" href="#descargar">Descargar NICO</a>
+  </nav>
+</div></header>
 
-<header class="barra">
-  <div class="contenedor barra-in">
-    <a class="logo" href="#inicio" aria-label="GMTO, inicio"><b>GMTO</b><span>Tecnología médica de precisión</span></a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
-      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <nav id="menu" class="menu">
-      <a href="#nico">NICO</a>
-      <a href="#planes">Planes</a>
-      <a href="#contacto">Contacto</a>
-      <a class="btn btn-chico" href="#descargar">Descargar NICO</a>
-    </nav>
+<main id="contenido">
+<section class="vista inicio" id="inicio" tabindex="-1"><div class="marco">
+  <h1>Alta tecnología médica</h1>
+  <div class="lamina portada tinta">
+    <div class="dice"><h2>NICO</h2>
+      <p>Suite integral para la práctica médica privada.</p>
+      <div class="btns"><a class="btn claro" href="#nico">Explorar NICO</a><a class="btn linea" href="#descargar">Descargar</a></div></div>
+    <video id="portada" muted loop playsinline preload="auto" poster="portada.jpg" aria-label="Montaje: resonancia de cráneo, un microscopio, células dividiéndose, una cirugía, radiografías de columna y una tomografía"><source src="portada.mp4" type="video/mp4"></video>
+    <button class="pausa" type="button" aria-label="Pausar el video"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path class="ii" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="tri" d="M8 5l11 7-11 7z"/></svg></button>
   </div>
-</header>
+</div>
+<div class="marco somos">
+  <div class="cab"><h2>Conocemos la medicina desde dentro</h2><p>En GMTO vivimos el ámbito médico y científico todos los días. Sabemos cómo funciona y, desde ahí, construimos la tecnología que necesita.</p></div>
+  <ul class="paneles">
+    <li class="abierto"><button type="button" aria-expanded="true"><video muted loop playsinline preload="none" poster="pasillo.jpg" aria-hidden="true" tabindex="-1"><source src="pasillo.mp4" type="video/mp4"></video><span class="lema"><b>Cambiando cómo se ejerce la medicina</b><span>Optimizamos el trabajo del médico para que cada paciente reciba una mejor atención.</span></span></button></li>
+    <li><button type="button" aria-expanded="false"><video muted loop playsinline preload="none" poster="corazon.jpg" aria-hidden="true" tabindex="-1"><source src="corazon.mp4" type="video/mp4"></video><span class="lema"><b>Tecnología de última generación</b><span>Inteligencia artificial, cifrado y automatización al servicio de la medicina de todos los días.</span></span></button></li>
+    <li><button type="button" aria-expanded="false"><video muted loop playsinline preload="none" poster="microscopio.jpg" aria-hidden="true" tabindex="-1"><source src="microscopio.mp4" type="video/mp4"></video><span class="lema"><b>Valores que no se negocian</b><span>Confidencialidad, rigor científico, ética y respeto por el criterio del médico.</span></span></button></li>
+  </ul>
+</div>
+</section>
 
-<main id="inicio">
+<section class="vista dia" id="nico" tabindex="-1" aria-label="NICO"><div class="marco">
+  <div class="carril" tabindex="0" aria-label="Recorrido por NICO; usa las flechas para avanzar">
+    <article class="escena suite" aria-label="NICO"><video muted loop playsinline preload="none" poster="barrido.jpg" aria-hidden="true" tabindex="-1"><source src="barrido.mp4" type="video/mp4"></video><div class="dice"><h3>Suite integral para la práctica médica privada</h3><a class="btn claro" href="#descargar">Descargar NICO</a></div><ul class="indice"><li><button type="button" data-ve="1">Expediente clínico</button></li><li><button type="button" data-ve="2">Consulta</button></li><li><button type="button" data-ve="3">Agenda</button></li><li><button type="button" data-ve="4">Informes médicos</button></li><li><button type="button" data-ve="5">Finanzas</button></li><li><button type="button" data-ve="2">IA integrada</button></li><li><button type="button" data-ve="6">Perfil para tu asistente</button></li></ul></article>
+    <article class="escena exp clara" aria-label="Expediente"><div class="dice"><h3>Expediente clínico, a tu manera</h3><ul class="puntos"><li><b>Ilimitado</b><span>Pacientes, notas y estudios sin tope, con los campos de tu especialidad.</span></li><li><b>IA local</b><span>Lee tus documentos y propone qué va en cada apartado, sin salir de tu computadora.</span></li><li><b>Cumplimiento NOM</b><span>Pide los apartados de la NOM-004 antes de firmar.</span></li></ul></div><div class="pantalla"><img src="expediente.webp" width="1722" height="936" alt="Resumen de una paciente en el expediente de NICO: alergias, signos vitales y diagnósticos"></div></article>
+    <article class="escena con" aria-label="Consulta"><img class="fondo" src="consulta.jpg" alt=""><div class="dice"><h3>Consulta con apoyo de IA local</h3><ol class="flujo"><li>Escucha activa</li><li>Notas</li><li>Recetas</li><li>Cobro</li></ol><p>Todo en un solo flujo.<br>En el consultorio o por videoconsulta.</p></div><div class="pantalla"><img src="nota.webp" width="1770" height="1128" alt="Nota de evolución en NICO, con las alergias siempre a la vista"></div></article>
+    <article class="escena age" aria-label="Agenda"><video muted loop playsinline preload="none" poster="quirofano.jpg" aria-hidden="true" tabindex="-1"><source src="quirofano.mp4" type="video/mp4"></video><div class="dice"><h3>Consultas, cirugías y eventos en un solo lugar</h3><ul class="puntos"><li><b>WhatsApp, las 24 horas</b><span>Tus pacientes piden, confirman y cambian su cita en el número de tu consultorio. Incluido en NICO Pro; Meta cobra los mensajes aparte.</span></li><li><b>Enlazada con tu asistente</b><span>Los dos ven la misma agenda, cada quien en su computadora.</span></li></ul></div><div class="lado"><ul class="chat" aria-label="Conversación de ejemplo"><li class="p">Buenas noches, ¿tendrá cita el jueves?</li><li class="n">Buenas noches. El jueves hay lugar a las 10:30, 12:00 y 17:00. ¿Cuál prefiere?</li></ul><div class="pantalla"><img src="agenda.webp" width="1500" height="893" alt="Agenda semanal de NICO con una cirugía a las 07:30 y las citas de la mañana"></div></div></article>
+    <article class="escena inf" aria-label="Informes"><img class="fondo" src="informe.jpg" alt=""><div class="dice"><h3>Informes médicos, revisados antes de entregarlos</h3><ul class="puntos"><li><b>Llenado con IA o manual</b><span>Desde tus notas, o a mano sobre el formato de la aseguradora.</span></li><li><b>Revisión de NICO</b><span>Busca los motivos frecuentes de rechazo y te dice qué falta, para reducir rechazos y tiempos de respuesta.</span></li></ul><p class="pie">Incluido en NICO Pro.</p></div><div class="pantalla"><img src="revision.webp" width="1197" height="840" alt="Revisión de un informe médico en NICO: falta el número de póliza"></div></article>
+    <article class="escena fin clara" aria-label="Finanzas"><div class="dice"><h3>Las finanzas del consultorio, al día</h3><ul class="puntos"><li><b>Caja</b><span>Lo cobrado, lo pendiente y el corte.</span></li><li><b>Facturación</b><span>Prepara la factura con los datos que pide el SAT; tú la timbras en su portal.</span></li><li><b>Datos fiscales</b><span>Los de cada paciente, guardados para la próxima.</span></li><li><b>Reportes</b><span>Por día, semana o mes, y listos para tu contador.</span></li></ul></div><div class="pantalla"><img src="finanzas.webp" width="1500" height="611" alt="Finanzas de NICO con lo cobrado en el mes"></div></article>
+    <article class="escena asi" aria-label="Asistente"><div class="dice"><h3>Tu asistente, desde su computadora</h3><ul class="puntos"><li><b>Agenda y cobra</b><span>También prepara facturas y te escribe por NICO.</span></li><li><b>Sin ver el expediente</b><span>Ni las notas ni el motivo de la cita.</span></li><li><b>Incluida en tu licencia</b><span>Sin costo extra en los dos planes.</span></li></ul></div><div class="pantalla"><img src="asistente.webp" width="1770" height="1073" alt="Inicio de la asistente en NICO: agenda, cobros, facturas y mensajes con el médico"></div></article>
+  </div>
+  <nav class="reloj" aria-label="Partes de NICO"><ol><li><button type="button" data-h="0">NICO</button></li><li><button type="button" data-h="1">Expediente</button></li><li><button type="button" data-h="2">Consulta</button></li><li><button type="button" data-h="3">Agenda</button></li><li><button type="button" data-h="4">Informes</button></li><li><button type="button" data-h="5">Finanzas</button></li><li><button type="button" data-h="6">Asistente</button></li></ol>
+    <p class="nota">Pacientes y montos sintéticos.</p>
+    <div class="flechas"><button type="button" data-ir="-1" aria-label="Anterior">←</button><button type="button" data-ir="1" aria-label="Siguiente">→</button></div></nav>
+</div>
+<div class="marco planes">
+  <div class="cab"><h2>Planes que se adaptan a tus necesidades</h2><p>Incluye 2 cuentas: médico y asistente.</p></div>
+  <div class="par">
+    <div class="plan"><h3>NICO Essential</h3><p class="precio">$699</p><p>al mes, o $7,689 al año, IVA incluido</p>
+      <ul><li>Expediente clínico ilimitado</li><li>IA local integrada</li><li>Consulta con nota, receta y cobro, presencial o por video</li><li>Agenda</li><li>Finanzas, caja y apoyo en facturación</li><li>Hasta 2 computadoras</li></ul>
+      <a class="btn" href="https://wa.me/523321649092?text=Hola%2C%20quiero%20contratar%20NICO%20Essential." target="_blank" rel="noopener">Contratar Essential</a></div>
+    <div class="plan pro tinta"><h3>NICO Pro</h3><p class="precio">$999</p><p>al mes, o $10,989 al año, IVA incluido</p>
+      <ul><li>Todo lo de NICO Essential</li><li>Informes médicos, con revisión e integración de IA</li><li>Integración con WhatsApp Business: agenda las 24 horas del día</li><li>Atención personalizada</li><li>Hasta 2 computadoras</li></ul>
+      <a class="btn claro" href="https://wa.me/523321649092?text=Hola%2C%20quiero%20contratar%20NICO%20Pro." target="_blank" rel="noopener">Contratar Pro</a></div>
+  </div>
+</div>
+<div class="priv tinta"><div class="marco">
+  <video muted loop playsinline preload="none" poster="cerebro.jpg" aria-label="Recorrido por los cortes de una resonancia magnética de cráneo"><source src="cerebro.mp4" type="video/mp4"></video>
+  <div><h2 class="titulo">El expediente se queda en tu computadora</h2>
+    <dl>
+      <div><dt>La inteligencia artificial que escucha es local</dt><dd>El audio y la nota se procesan en tu equipo. No se mandan a internet.</dd></div>
+      <div><dt>Cifrado con una llave que no tenemos</dt><dd>Expedientes, recetas, estudios y cobros se guardan cifrados. La llave depende de tu contraseña.</dd></div>
+      <div><dt>Lo que sí pasa por nuestro servidor</dt><dd>Tu licencia y, si los usas, WhatsApp, la conexión con tu asistente y el enlace de tus videoconsultas. El expediente, nunca.</dd></div>
+    </dl>
+    <a class="nota" href="privacidad.html">Leer el aviso de privacidad</a></div>
+</div></div>
+</section>
 
-  <!-- GMTO -->
-  <section class="heroe">
-    <div class="contenedor heroe-in">
-      <p class="ceja">GMTO · Guadalajara, Jalisco</p>
-      <h1>Tecnología médica<br>de <em>precisión.</em></h1>
-      <p class="entrada">Hacemos software para consultorios médicos en México. Herramientas claras, que cuidan los datos de tus
-        pacientes y te devuelven el tiempo que hoy se va en papeleo.</p>
-      <div class="acciones">
-        <a class="btn" href="#nico">Conoce NICO</a>
-        <a class="btn btn-claro" href="#descargar">Descargar para Windows y Mac</a>
-      </div>
-    </div>
-  </section>
+<section class="vista klein tinta" id="descargar" tabindex="-1"><video muted loop playsinline preload="none" poster="auscultacion.jpg" aria-hidden="true" tabindex="-1"><source src="auscultacion.mp4" type="video/mp4"></video><div class="marco">
+  <div><h2>Descarga NICO</h2>
+    <div class="btns"><a class="btn claro" href="/descargar" rel="nofollow">Para Windows</a><a class="btn linea" href="/descargar-mac" rel="nofollow">Para Mac</a></div></div>
+  <div>
+    <details><summary>Instalar en Windows</summary><ol>
+      <li>Abre el archivo que descargaste. Si aparece «Windows protegió su PC», elige «Más información» y luego «Ejecutar de todas formas».</li>
+      <li>Escribe tu código de licencia y crea tu cuenta con tu correo.</li><li>Guarda tu código de rescate y registra tu consultorio.</li>
+      <li>Si quieres la escucha, instala la inteligencia artificial local desde Configuración. Se baja una sola vez.</li>
+      <li>En la computadora de tu asistente usa el mismo instalador, elige «Soy la asistente» y escribe el código de enlace.</li></ol></details>
+    <details><summary>Instalar en Mac</summary><ol>
+      <li>Abre el archivo y arrastra NICO a Aplicaciones.</li>
+      <li>La primera vez la Mac no lo deja abrir: elige «Listo», ve a Ajustes del Sistema, Privacidad y seguridad, y elige «Abrir de todos modos».</li>
+      <li>Escribe tu código de licencia y crea tu cuenta con tu correo.</li><li>Guarda tu código de rescate y registra tu consultorio.</li>
+      <li>Cuando uses la escucha, permite el micrófono. Necesita macOS 14 o más nuevo.</li></ol></details>
+    <details><summary>Qué computadora necesito</summary><ul>
+      <li>Windows 10 u 11 de 64 bits, o una Mac con chip de Apple y macOS 13 o más nuevo.</li>
+      <li>Para la inteligencia artificial local: 8 gigabytes de memoria como mínimo, 16 para el modelo más preciso, y de 3 a 8 gigabytes libres.</li>
+      <li>Internet para activar la licencia y recibir actualizaciones.</li></ul></details>
+  </div>
+</div></section>
 
-  <!-- NICO -->
-  <section id="nico" class="nico">
-    <div class="contenedor">
-      <p class="marca-nico"><b>NICO</b><span>by GMTO</span></p>
-      <h2 class="titulo-grande">Todo tu consultorio<br>en un mismo programa.</h2>
-      <p class="entrada centro">Expediente, consulta, agenda, informes médicos y finanzas. Un solo programa, en tu computadora.</p>
-      <figure class="video">
-        <video controls playsinline preload="none" poster="portada.jpg">
-          <source src="nico-lanzamiento.mp4" type="video/mp4">
-        </video>
-        <figcaption>Video de presentación, filmado con datos ficticios.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="servicios" aria-label="Servicios de NICO">
-    <div class="contenedor">
-
-      <article class="servicio">
-        <div class="texto">
-          <h3>Expediente clínico</h3>
-          <ul>
-            <li>Llénalo a mano o con inteligencia artificial local: NICO escucha la consulta, con el consentimiento del paciente, y propone la nota.</li>
-            <li>Nunca sale de tu computadora.</li>
-            <li>Personalizable con tus propios campos, y descargable en PDF.</li>
-            <li>Conforme a las normas mexicanas (NOM-004).</li>
-          </ul>
-        </div>
-        <div class="pantallas">
-          <div class="ventana"><span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="escucha.webp" alt="Nota de consulta llenada con la escucha activa de NICO" loading="lazy" width="1600" height="1000"></div>
-          <img class="sobre" src="expediente-pdf.webp" alt="Expediente descargado en PDF" loading="lazy" width="700" height="906">
-        </div>
-      </article>
-
-      <article class="servicio inverso">
-        <div class="texto">
-          <h3>Consulta</h3>
-          <ul>
-            <li>Nota, receta y cobro en un solo flujo, a pocos clics de distancia.</li>
-            <li>Receta con tu membrete y tu firma, lista para imprimir.</li>
-            <li>Con opción de telemedicina: videoconsulta dentro de NICO, con la nota a un lado.</li>
-          </ul>
-        </div>
-        <div class="pantallas">
-          <div class="ventana"><span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="receta.webp" alt="Receta médica en NICO" loading="lazy" width="1600" height="1000"></div>
-        </div>
-      </article>
-
-      <article class="servicio">
-        <div class="texto">
-          <h3>Agenda</h3>
-          <ul>
-            <li>Consultas, cirugías y otros eventos, en una sola vista.</li>
-            <li>Al día en tu computadora y en la de tu asistente.</li>
-            <li>Por WhatsApp <span class="chip">Próximamente</span></li>
-          </ul>
-        </div>
-        <div class="pantallas">
-          <div class="ventana"><span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="agenda.webp" alt="Agenda semanal con consultas, una cirugía y una sesión hospitalaria" loading="lazy" width="1600" height="1000"></div>
-        </div>
-      </article>
-
-      <article class="servicio inverso">
-        <div class="texto">
-          <h3>Informes médicos <span class="chip chip-pro">NICO Pro</span></h3>
-          <ul>
-            <li>Los formatos de las aseguradoras, llenados a mano, con inteligencia artificial o directo desde el expediente.</li>
-            <li>Revisados antes de entregarlos, para disminuir los rechazos.</li>
-          </ul>
-        </div>
-        <div class="pantallas">
-          <div class="ventana"><span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="revision-informe.webp" alt="Revisión de un informe médico antes de entregarlo" loading="lazy" width="1600" height="1000"></div>
-        </div>
-      </article>
-
-      <article class="servicio">
-        <div class="texto">
-          <h3>Finanzas</h3>
-          <ul>
-            <li>Caja y corte del día.</li>
-            <li>Apoyo en la facturación (CFDI 4.0).</li>
-            <li>Reportes para ti y para tu contador.</li>
-          </ul>
-        </div>
-        <div class="pantallas">
-          <div class="ventana"><span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="caja.webp" alt="Caja del día en NICO" loading="lazy" width="1600" height="1000"></div>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="privacidad">
-    <div class="contenedor">
-      <div class="tarjeta-klein">
-      <h2>Los datos de tus pacientes<br>nunca salen de tu computadora.</h2>
-      <div class="tres">
-        <div>
-          <h3>Inteligencia artificial local</h3>
-          <p>La escucha, el dictado y las propuestas de nota corren en tu propia computadora. Ningún audio ni expediente se manda a internet.</p>
-        </div>
-        <div>
-          <h3>Todo cifrado</h3>
-          <p>El expediente, la agenda, la cobranza y los informes se guardan cifrados en tu disco.</p>
-        </div>
-        <div>
-          <h3>Hecho para México</h3>
-          <p>Expediente conforme a la NOM-004, facturación con el catálogo del SAT y aviso de privacidad conforme a la ley de 2025.</p>
-        </div>
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="licencia">
-    <div class="contenedor licencia-in">
-      <div>
-        <h2>Una licencia.<br>Dos computadoras.</h2>
-        <p class="entrada">Tu licencia incluye la computadora del médico y la de tu asistente. Ella lleva la agenda, los cobros y los
-          mensajes; el expediente, la consulta, la receta y los informes son solo tuyos.</p>
-      </div>
-      <div class="ventana"><span class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i></span><img src="agenda-asistente.webp" alt="La agenda como la ve la asistente" loading="lazy" width="1600" height="1000"></div>
-    </div>
-  </section>
-
-  <!-- Planes -->
-  <section id="planes" class="planes">
-    <div class="contenedor">
-      <h2 class="titulo-grande centro">Elige tu plan.</h2>
-      <p class="entrada centro">Precios al mes, con IVA incluido. Si pagas el año, son 12 meses al precio de 11.</p>
-      <div class="tarjetas">
-        <div class="plan">
-          <h3>NICO Essential</h3>
-          <p class="precio"><b>$699</b> al mes</p>
-          <p class="anual">o $7,689 al año</p>
-          <ul class="incluye">
-            <li>Expediente clínico con inteligencia artificial local</li>
-            <li>Consulta: nota, receta y cobro</li>
-            <li>Agenda de consultas, cirugías y eventos</li>
-            <li>Finanzas: caja, facturación y reportes</li>
-            <li>Telemedicina</li>
-            <li>Dos computadoras: médico y asistente</li>
-          </ul>
-          <a class="btn btn-claro" href="#contacto">Lo quiero</a>
-        </div>
-        <div class="plan plan-pro">
-          <p class="recomendado">El más completo</p>
-          <h3>NICO Pro</h3>
-          <p class="precio"><b>$999</b> al mes</p>
-          <p class="anual">o $10,989 al año</p>
-          <ul class="incluye">
-            <li>Todo lo de NICO Essential</li>
-            <li class="extra">Informes médicos para aseguradoras, con revisión</li>
-            <li class="extra">Asistente de WhatsApp <span class="chip chip-claro">Próximamente</span></li>
-          </ul>
-          <a class="btn btn-blanco" href="#contacto">Lo quiero</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Descarga -->
-  <section id="descargar" class="descarga">
-    <div class="contenedor descarga-in">
-      <div>
-        <h2>Descarga NICO</h2>
-        <p class="entrada">Versión 0.9.5 para Windows y Mac.</p>
-        <div class="descarga-botones">
-          <a class="btn btn-grande" href="/descargar" rel="nofollow">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-            Descargar para Windows
-          </a>
-          <a class="btn btn-grande btn-claro" href="/descargar-mac" rel="nofollow">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-            Descargar para Mac
-          </a>
-        </div>
-        <p class="pequeno">Unos 125 megabytes cada uno. Necesitas tu código de licencia para activarlo.</p>
-      </div>
-      <div class="pasos">
-        <h3>Cómo instalarlo en Windows</h3>
-        <ol>
-          <li>Abre el archivo que descargaste. Si Windows muestra «Windows protegió su PC», elige «Más información» y luego «Ejecutar de todas formas».</li>
-          <li>Escribe tu código de licencia y crea tu cuenta con tu correo.</li>
-          <li>Guarda tu código de rescate y registra tu consultorio.</li>
-          <li>Opcional: en Configuración, Inteligencia artificial local, NICO baja los modelos una sola vez.</li>
-          <li>En la computadora de tu asistente usa el mismo instalador, elige «Soy la asistente» y escribe el código de enlace que sacas en Tu asistente.</li>
-        </ol>
-        <h3>Cómo instalarlo en Mac</h3>
-        <ol>
-          <li>Abre el archivo que descargaste y arrastra NICO a la carpeta Aplicaciones.</li>
-          <li>Abre NICO desde Aplicaciones. La primera vez la Mac no lo deja abrir: elige «Listo», ve a Ajustes del Sistema, Privacidad y seguridad, y elige «Abrir de todos modos». Solo se hace una vez.</li>
-          <li>Escribe tu código de licencia y crea tu cuenta con tu correo.</li>
-          <li>Guarda tu código de rescate y registra tu consultorio.</li>
-          <li>Opcional: en Configuración, Inteligencia artificial local, NICO baja los modelos una sola vez (necesita macOS 14 o más nuevo).</li>
-          <li>Cuando uses la escucha o una videoconsulta por primera vez, la Mac pregunta si NICO puede usar el micrófono y la cámara: elige «Permitir».</li>
-        </ol>
-        <h3>Requisitos</h3>
-        <ul class="requisitos">
-          <li>Windows 10 u 11 de 64 bits, o una Mac con chip de Apple (M1 o más nuevo) y macOS 13 o más nuevo.</li>
-          <li>Para la inteligencia artificial local: 8 gigabytes de memoria como mínimo y 16 para el modelo más preciso, además de 3 a 8 gigabytes libres en el disco.</li>
-          <li>Internet para activar la licencia y recibir actualizaciones. En Windows se instalan con un clic; en Mac, NICO te avisa y bajas la versión nueva aquí.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contacto -->
-  <section id="contacto" class="contacto">
-    <div class="contenedor centro">
-      <div class="esteto-zona">
-        <svg class="esteto esteto-atras" viewBox="0 0 420 660" aria-hidden="true"><defs>
-<linearGradient id="estm" x1="0" x2="1"><stop offset="0" stop-color="#8E949D"/><stop offset=".45" stop-color="#F6F7F9"/><stop offset="1" stop-color="#858B94"/></linearGradient>
-<radialGradient id="estc" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#D2D5DA"/><stop offset="1" stop-color="#7B818A"/></radialGradient>
-<radialGradient id="estd" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#EEF0F2"/><stop offset="1" stop-color="#8A9099"/></radialGradient>
-<filter id="ests" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="12"/></filter>
-</defs><g transform="translate(420 0) scale(-1 1)">
-<path d="M156 60 C120 128 118 206 182 250" fill="none" stroke="url(#estm)" stroke-width="14" stroke-linecap="round"/>
-<path d="M308 44 C346 118 334 204 282 250" fill="none" stroke="url(#estm)" stroke-width="14" stroke-linecap="round"/>
-<path d="M182 250 C194 306 270 306 282 250" fill="none" stroke="#15171C" stroke-width="24" stroke-linecap="round"/>
-<g class="tubo-a"><path d="M232 292 V372 C232 432 206 446 180 440 C152 434 138 398 138 330 C138 286 112 266 92 278" pathLength="1" fill="none" stroke="#15171C" stroke-width="20" stroke-linecap="round"/><path d="M232 292 V372 C232 432 206 446 180 440 C152 434 138 398 138 330 C138 286 112 266 92 278" pathLength="1" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="4" stroke-linecap="round" transform="translate(-3 -2)"/></g>
-<ellipse cx="156" cy="44" rx="15" ry="23" transform="rotate(28 156 44)" fill="#2A2D33"/>
-<ellipse cx="310" cy="28" rx="15" ry="23" transform="rotate(-38 310 28)" fill="#2A2D33"/>
-</g></svg>
-        <div class="tarjeta-vidrio contacto-in">
-      <h2 class="titulo-grande">Una nueva era para<br>la práctica médica empieza hoy.</h2>
-      <p class="entrada centro">Escríbenos y te ayudamos a empezar.</p>
-      <div class="acciones centro-flex">
-        <a class="btn btn-grande" href="https://wa.me/523321649092?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20NICO." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>
-          WhatsApp · 33 2164 9092
-        </a>
-        <a class="btn btn-claro btn-grande" href="mailto:medtecdeoccidente@gmail.com">medtecdeoccidente@gmail.com</a>
-      </div>
-      </div>
-        <svg class="esteto esteto-frente" viewBox="0 0 420 660" aria-hidden="true"><defs>
-<linearGradient id="estm" x1="0" x2="1"><stop offset="0" stop-color="#8E949D"/><stop offset=".45" stop-color="#F6F7F9"/><stop offset="1" stop-color="#858B94"/></linearGradient>
-<radialGradient id="estc" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#D2D5DA"/><stop offset="1" stop-color="#7B818A"/></radialGradient>
-<radialGradient id="estd" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#EEF0F2"/><stop offset="1" stop-color="#8A9099"/></radialGradient>
-<filter id="ests" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="12"/></filter>
-</defs><g transform="translate(420 0) scale(-1 1)">
-<g class="campana"><ellipse cx="164" cy="626" rx="70" ry="18" fill="#141A2D" opacity=".30" filter="url(#ests)"/>
-<g class="tubo-f"><path d="M92 278 C64 294 62 352 96 396 C116 422 140 440 150 492" pathLength="1" fill="none" stroke="#15171C" stroke-width="20" stroke-linecap="round"/><path d="M92 278 C64 294 62 352 96 396 C116 422 140 440 150 492" pathLength="1" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="4" stroke-linecap="round" transform="translate(-3 -2)"/></g>
-<circle cx="150" cy="560" r="70" fill="url(#estc)" stroke="#15171C" stroke-width="11"/>
-<circle cx="150" cy="560" r="38" fill="url(#estd)" stroke="#15171C" stroke-width="7"/>
-<circle cx="150" cy="560" r="5" fill="#15171C"/>
-<path d="M104 524 A60 60 0 0 1 146 502" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="4" stroke-linecap="round"/></g>
-</g></svg>
-      </div>
-    </div>
-  </section>
-
+<section class="vista contacto tinta" id="contacto" tabindex="-1"><video muted loop playsinline preload="none" poster="consultorio.jpg" aria-hidden="true" tabindex="-1"><source src="consultorio.mp4" type="video/mp4"></video><div class="marco">
+  <h2>Revoluciona tu práctica médica</h2><p>Contáctanos y te ayudamos a empezar.</p>
+  <div class="btns"><a class="btn" href="https://wa.me/523321649092?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20NICO." target="_blank" rel="noopener">WhatsApp 33 2164 9092</a><a class="btn linea" href="mailto:medtecdeoccidente@gmail.com">medtecdeoccidente@gmail.com</a></div>
+</div></section>
 </main>
 
-<footer class="pie">
-  <div class="contenedor pie-in">
-    <p><b>GMTO</b> · Guadalajara, Jalisco, México · © 2026</p>
-    <nav>
-      <a href="privacidad.html">Aviso de privacidad</a>
-      <a href="terminos.html">Términos y condiciones</a>
-      <a href="eliminar-datos.html">Eliminación de datos</a>
-    </nav>
-  </div>
-</footer>
+<footer><div class="marco">
+  <div class="pie-marca"><a class="logo" href="#inicio">GMTO</a><p>Grupo Médico-Tecnológico de Occidente. Medicina, ciencia e ingeniería.</p></div>
+  <nav aria-label="NICO"><h2>NICO</h2><ul><li><a href="#nico">Explorar NICO</a></li><li><a href="#descargar">Descargar</a></li></ul></nav>
+  <nav aria-label="Legal"><h2>Legal</h2><ul><li><a href="privacidad.html">Aviso de privacidad</a></li><li><a href="terminos.html">Términos y condiciones</a></li><li><a href="eliminar-datos.html">Eliminación de datos</a></li></ul></nav>
+  <address><h2>Contacto</h2><ul><li><a href="https://wa.me/523321649092?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20NICO." target="_blank" rel="noopener">WhatsApp 33 2164 9092</a></li><li><a href="mailto:medtecdeoccidente@gmail.com">medtecdeoccidente@gmail.com</a></li><li><a href="https://www.instagram.com/gmtomed/" target="_blank" rel="noopener">Instagram @gmtomed</a></li><li>Guadalajara, Jalisco, México</li></ul></address>
+  <div class="pie-fin"><p>© 2026 GMTO. Todos los derechos reservados.</p><p class="cred">Imágenes: fotografías de Shixart1985, <a href="https://creativecommons.org/licenses/by/2.0/deed.es" target="_blank" rel="noopener">CC BY 2.0</a>, vía Wikimedia Commons, recortadas; células, consorcio Mitocheck, vía Cell Tracking Challenge; estudios de muestra, 3D Slicer; videos, Pexels.</p></div>
+</div></footer>
 
 <script>
-(function () {
-  var b = document.querySelector('.menu-btn'), m = document.getElementById('menu');
-  b.addEventListener('click', function () {
-    var abierto = m.classList.toggle('abierto');
-    b.setAttribute('aria-expanded', abierto ? 'true' : 'false');
-  });
-  m.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') { m.classList.remove('abierto'); b.setAttribute('aria-expanded', 'false'); }
-  });
-})();
+{
+  const $=(q,d=document)=>d.querySelector(q),$$=(q,d=document)=>[...d.querySelectorAll(q)];
+  const b=$('.menu'),n=$('#nav'),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const cierra=()=>{n.classList.remove('abierto');b.setAttribute('aria-expanded','false')};
+  b.addEventListener('click',()=>b.setAttribute('aria-expanded',n.classList.toggle('abierto')));
+
+  // una vista a la vez: #inicio, #nico, #descargar, #contacto; planes y privacidad van debajo del recorrido, en #nico
+  const vistas=$$('.vista');
+  function muestra(mueve){
+    const id=location.hash.slice(1),v=vistas.find(x=>x.id===id)||vistas[0];
+    vistas.forEach(x=>x.hidden=x!==v);
+    document.body.dataset.vista=v.id;
+    $$('#nav a').forEach(a=>a.getAttribute('href')==='#'+v.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+    cierra();scrollTo({top:0,behavior:'instant'});if(v.id==='nico')$('.carril').scrollTo({left:0,behavior:'instant'});if(mueve)v.focus({preventScroll:true});
+  }
+  document.body.classList.add('js');muestra();
+  addEventListener('hashchange',()=>muestra(true));
+
+  // el recorrido va de lado
+  const c=$('.carril'),esc=$$('.escena',c),hs=$$('.reloj [data-h]'),fl=$$('.flechas button');let en=0;
+  const ir=k=>{k=Math.max(0,Math.min(esc.length-1,k));c.scrollTo({left:esc[k].offsetLeft-esc[0].offsetLeft,behavior:quieto?'auto':'smooth'})};
+  const marca=()=>{en=esc.reduce((m,e,i)=>Math.abs(e.offsetLeft-esc[0].offsetLeft-c.scrollLeft)<Math.abs(esc[m].offsetLeft-esc[0].offsetLeft-c.scrollLeft)?i:m,0);
+    hs.forEach((h,i)=>i===en?h.setAttribute('aria-current','true'):h.removeAttribute('aria-current'));
+    fl[0].disabled=en===0;fl[1].disabled=en===esc.length-1;
+    const l=$('.reloj ol'),h=hs[en];if(l.scrollWidth>l.clientWidth)l.scrollTo({left:h.offsetLeft-l.clientWidth/2+h.offsetWidth/2,behavior:'smooth'})};
+  hs.forEach((h,i)=>h.addEventListener('click',()=>ir(i)));
+  $$('[data-ve]').forEach(x=>x.addEventListener('click',()=>ir(+x.dataset.ve)));
+  fl.forEach(f=>f.addEventListener('click',()=>ir(en+ +f.dataset.ir)));
+  c.addEventListener('scroll',marca,{passive:true});marca();
+  addEventListener('keydown',e=>{if(document.body.dataset.vista!=='nico'||e.altKey||e.metaKey||e.ctrlKey)return;
+    if(e.key==='ArrowRight'){e.preventDefault();ir(en+1)}else if(e.key==='ArrowLeft'){e.preventDefault();ir(en-1)}});
+
+  // los tres principios: uno abierto a la vez
+  const pan=$$('.paneles li'),abre=x=>pan.forEach(p=>{const si=p===x;p.classList.toggle('abierto',si);$('button',p).setAttribute('aria-expanded',si)});
+  pan.forEach(p=>{$('button',p).addEventListener('click',()=>abre(p));$('button',p).addEventListener('focus',()=>abre(p));if(matchMedia('(hover:hover)').matches)p.addEventListener('mouseenter',()=>abre(p))});
+
+  // video de portada con pausa; los demás corren solo mientras se ven
+  const v=$('#portada'),pz=$('.pausa');
+  const pinta=()=>{pz.classList.toggle('parado',v.paused);pz.setAttribute('aria-label',v.paused?'Reproducir el video':'Pausar el video')};
+  pz.addEventListener('click',()=>{if(v.paused){delete v.dataset.fijo;v.play()}else{v.dataset.fijo='1';v.pause()}});
+  v.addEventListener('play',pinta);v.addEventListener('pause',pinta);pinta();
+  if(!quieto){const ver=new IntersectionObserver(l=>l.forEach(x=>{x.isIntersecting&&!x.target.dataset.fijo?x.target.play().catch(()=>{}):x.target.pause()}),{threshold:.3});
+    $$('video').forEach(x=>ver.observe(x))}
+}
 </script>
 </body>
 </html>
