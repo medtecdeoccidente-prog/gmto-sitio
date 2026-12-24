@@ -48,6 +48,21 @@ p{text-wrap:pretty}a{color:inherit}img,video{display:block;width:100%;height:aut
 .pausa{position:absolute;z-index:2;right:clamp(16px,2vw,28px);bottom:clamp(16px,2vw,28px);width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:10px;background:rgba(12,17,28,.62);color:var(--hueso);cursor:pointer}
 .pausa:hover{background:rgba(12,17,28,.85)}.pausa .tri,.pausa.parado .ii{display:none}.pausa.parado .tri{display:inline}
 
+/* NICO en el inicio */
+.vitrina{padding-block:clamp(24px,3.6svh,40px) clamp(40px,7svh,76px)}
+.vitrina .cab,.somos .cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(32px,6vw,110px);align-items:end}
+.vitrina h2{font-size:clamp(32px,min(4.2vw,8svh),66px);line-height:1.04;letter-spacing:-.035em}.vitrina .cab p{font-size:clamp(17px,1.3vw,20px);line-height:1.5;color:var(--gris);max-width:30em}
+.vit{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);margin-top:clamp(24px,4svh,44px);align-items:center}
+.partes button{display:block;width:100%;text-align:left;border:0;background:none;color:var(--gris);font:inherit;cursor:pointer;padding:clamp(8px,1.3svh,13px) 0 clamp(8px,1.3svh,13px) 20px;border-left:2px solid var(--raya);transition:color .2s}
+.partes button:hover{color:var(--tinta)}.partes b{display:block;font:600 clamp(20px,1.7vw,26px)/1.2 "Inter Display",Inter,sans-serif;letter-spacing:-.02em}
+.partes span{display:none;margin-top:6px;font-size:16px;line-height:1.45;color:var(--gris);max-width:26em}
+.partes [aria-pressed=true]{color:var(--tinta);border-left-color:var(--klein)}.partes [aria-pressed=true] span{display:block}
+.fotos{position:relative;aspect-ratio:1.62;max-height:62svh;width:100%;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 24px 60px -28px rgba(12,17,28,.4),0 0 0 1px var(--raya)}
+.fotos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;opacity:0;visibility:hidden;transition:opacity .3s}.fotos img.si{opacity:1;visibility:visible}
+.cambia:not([hidden]){position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;padding:4px;border-radius:999px;background:rgba(12,17,28,.88);box-shadow:0 10px 30px -10px rgba(12,17,28,.5)}
+.cambia button{border:0;background:none;color:rgba(243,240,234,.75);font:500 14px/1 Inter,sans-serif;padding:11px 16px;border-radius:999px;cursor:pointer;white-space:nowrap}.cambia [aria-pressed=true]{background:var(--hueso);color:var(--tinta)}
+.vitrina .btns{margin-top:clamp(20px,3.4svh,34px);align-items:center}.vitrina .nota{margin:0 0 0 auto;font-size:11px;color:var(--gris)}.vitrina .btn.linea:hover{background:rgba(12,17,28,.06)}
+
 /* quién es GMTO */
 .somos{padding-block:clamp(24px,3.6svh,40px) clamp(56px,9svh,96px)}
 .somos .cab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(32px,6vw,110px);align-items:end}
@@ -106,6 +121,17 @@ p{text-wrap:pretty}a{color:inherit}img,video{display:block;width:100%;height:aut
 .planes h2{font-size:clamp(30px,min(3.4vw,6.4svh),56px);line-height:1.05}.planes .cab p{color:var(--gris)}.planes .par{margin-top:clamp(18px,3svh,34px)}
 .titulo{font-size:clamp(34px,min(4.2vw,8svh),64px);max-width:13em}
 
+/* todo lo que incluye: debajo de los planes, plegado */
+.dia .todo{display:block;min-height:0;padding-block:0 clamp(64px,10svh,112px)}
+.todo h2{font-size:clamp(28px,min(3.4vw,6.4svh),56px);line-height:1.05}
+.todo details,.todo details:last-of-type{border-color:var(--raya)}.todo summary:hover{color:var(--klein)}
+.toda>summary{min-height:clamp(84px,12svh,120px);gap:20px}.toda>summary::after{font-size:clamp(34px,3vw,46px)}
+.grupos summary{min-height:56px;font:600 clamp(18px,1.4vw,21px)/1.25 "Inter Display",Inter,sans-serif;letter-spacing:-.015em}.grupos details[open] summary{color:var(--klein)}
+.grupos details:last-of-type{border-bottom:0}
+.grupos ul{display:block;columns:3 260px;column-gap:clamp(32px,5vw,84px);list-style:none;padding:0 0 26px;opacity:1}
+.grupos li{break-inside:avoid;padding:6px 0;font-size:15px;line-height:1.45}
+.solo{display:inline-block;margin-left:4px;padding:3px 8px;border-radius:6px;background:var(--tinta);color:var(--hueso);font:500 12px/1.2 Inter,sans-serif;letter-spacing:0;white-space:nowrap;vertical-align:2px}
+
 /* las demás vistas llenan la pantalla y se centran */
 .priv .marco,.klein .marco,.contacto .marco{min-height:max(560px,var(--libre))}
 .contacto .marco{display:flex;flex-direction:column;justify-content:center}
@@ -135,7 +161,7 @@ p{text-wrap:pretty}a{color:inherit}img,video{display:block;width:100%;height:aut
 .klein h2{font-size:clamp(44px,6vw,96px);letter-spacing:-.04em}.klein .btns{margin:32px 0 20px}.klein .nota{opacity:.8}
 details{border-top:1px solid rgba(255,255,255,.32)}details:last-of-type{border-bottom:1px solid rgba(255,255,255,.32)}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:64px;font-weight:500;font-size:19px}
-summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;font-weight:400;line-height:1}details[open] summary::after{content:"−"}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;font-weight:400;line-height:1}details[open]>summary::after{content:"−"}
 details ol,details ul{padding:0 0 26px 22px;display:grid;gap:10px;opacity:.92}details ol{list-style:decimal}details ul{list-style:disc}
 
 /* contacto y pie */
@@ -164,6 +190,7 @@ footer li a{display:inline-block;padding:4px 0;color:var(--gris);text-decoration
 .texto a{text-underline-offset:4px}
 
 @media(max-width:900px){
+  .vitrina .cab{grid-template-columns:minmax(0,1fr)}.vit{grid-template-columns:minmax(0,1fr);gap:20px}.fotos{order:-1;aspect-ratio:1.5}.vitrina .nota{margin:0;width:100%}
   footer .marco{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 20px}.pie-marca,footer address{grid-column:1/-1}footer li a{padding:7px 0}footer ul{gap:0}
   .somos .cab{grid-template-columns:minmax(0,1fr)}.paneles{flex-direction:column;height:min(620px,82svh);gap:10px}.paneles li.abierto{flex-grow:3}.lema b{font-size:20px}.lema>span{font-size:15.5px}
   .legal{grid-template-columns:minmax(0,1fr);gap:28px}.legal>header{position:static}.texto{font-size:16px}
@@ -181,3 +208,4 @@ footer li a{display:inline-block;padding:4px 0;color:var(--gris);text-decoration
   .priv .marco,.klein .marco,.par{grid-template-columns:minmax(0,1fr)}.priv video{max-width:300px;margin-inline:auto}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:700px){.cambia:not([hidden]){bottom:8px;padding:3px}.cambia button{font-size:12px;padding:8px 11px}}
