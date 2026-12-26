@@ -158,7 +158,7 @@ p{text-wrap:pretty}a{color:inherit}img,video{display:block;width:100%;height:aut
 .klein::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(12,17,28,.82) 0%,rgba(12,17,28,.56) 30%,rgba(12,17,28,.16) 44%,rgba(12,17,28,.72) 58%,rgba(12,17,28,.84) 100%)}
 .klein>.marco{position:relative;z-index:1}
 .klein .marco{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(32px,6vw,112px);padding-block:40px;align-items:center}
-.klein h2{font-size:clamp(44px,6vw,96px);letter-spacing:-.04em}.klein .btns{margin:32px 0 20px}.klein .nota{opacity:.8}
+.klein h2{font-size:clamp(44px,6vw,96px);letter-spacing:-.04em}.klein .btns{margin:32px 0 20px}.licencia{margin-top:30px}.licencia .btns{margin:14px 0 0}.klein .nota{opacity:.8}
 details{border-top:1px solid rgba(255,255,255,.32)}details:last-of-type{border-bottom:1px solid rgba(255,255,255,.32)}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:64px;font-weight:500;font-size:19px}
 summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;font-weight:400;line-height:1}details[open]>summary::after{content:"−"}
